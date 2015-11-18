@@ -3,10 +3,11 @@ This project was created to better understand the implementation of polymorphism
 
 ![Class Diagram](https://github.com/MarkPThomas/Polymorphism/blob/master/ClassDiagram1.jpg)
 
-** Class diagram showing the basic setup **
+**Class diagram showing the basic setup**
 
 (TBA)
-** Form used in the project with self-explanatory buttons **
+
+**Form used in the project with self-explanatory buttons**
 
 (TBA)
 ** Sample output from the form for testing intended implementation **
