@@ -10,4 +10,5 @@ This project was created to better understand the implementation of polymorphism
 **Form used in the project with self-explanatory buttons**
 
 (TBA)
-** Sample output from the form for testing intended implementation **
+
+**Sample output from the form for testing intended implementation**
